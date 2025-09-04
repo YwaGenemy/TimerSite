@@ -1,0 +1,171 @@
+body{
+    background: #191919;
+    color: #4f86ec;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    font-family: 'JetBrains Mono' , monospace !important;
+    font-size: 50px;
+
+    user-select: none;
+    gap: 50px;
+}
+
+h1{
+    font-size: 14px;
+}
+
+.wind{
+    position: absolute;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+
+    border-radius: calc(450px / 6);
+
+    flex-direction: column;
+
+    transition: all 200ms ease;
+}
+
+.circle{
+    position: relative;
+    background: #0f0f0f;
+
+    font-size: 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 300px;
+    width: 300px;
+
+    border-radius: 150px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 5px 9px 15px rgba(70, 128, 236, 0.5), inset 0 0 20px rgba(113, 162, 203, 0.5);
+}
+
+#timerMain{
+    margin-bottom: 5px;
+}
+
+#timer{
+    font-size: 20px;
+}
+
+.buttons{
+    position:relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: row;
+}
+
+.box{
+}
+
+#flag{
+    opacity: 0;
+
+    font-size: 25px;
+    cursor:pointer;
+    transition: all 150ms ease;
+}
+
+#play{
+    font-size: 50px;
+    cursor:pointer;
+}
+
+#restart{
+    color: grey;
+    opacity: 0;
+
+    font-size: 30px;
+    transition: all 150ms ease;
+}
+.goLeft{
+    transform: translateX(-30px);
+}
+
+.goRight{
+    transform: translateX(30px);
+}
+#intervals {
+    background: #0f0f0f;
+
+    display: flex;
+    opacity: 0;
+
+    align-items: center;
+
+    flex-direction: column;
+    scrollbar-width: none;
+
+    height: 350px;
+    width: 270px;
+
+    overflow: hidden;
+    overflow-y: scroll;
+
+    bottom: 300px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    margin-left: 450px;
+    margin-bottom: 50px;
+
+    transition: all 300ms ease;
+
+    box-shadow:0 0 5px rgba(70, 128, 236, 0.5), inset 0 0 5px rgba(113, 162, 203, 0.5);
+}
+
+.interval {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    opacity: 0;
+
+    background: #0f0f0f;
+    font-size: 15px;
+
+    height: 30px;
+    width: 230px;
+
+
+    flex-shrink: 0;
+
+    border-bottom: 2px solid #323232;
+    padding-bottom: 5px;
+
+    transition: all 300ms ease, opacity 500ms ease, transform 400ms ease;
+
+}
+
+
+
+.number{
+    background: blue;
+}
+
+.windLeft{
+    transform: translateX(-150px);
+}
+
